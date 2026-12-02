@@ -3,11 +3,10 @@ I study popular music as a cultural and industrial system where gender, sexualit
 
 ## Current Positions
 - Full Professor at Pontificia Universidad Católica de Chile, with a joint appointment in College UC and the Instituto de Música
-- [Director de Docencia](https://college.uc.cl/autoridades-y-equipos/direccion-de-docencia/) at College UC  
 - Principal Investigator at [Millennium Nucleus in Musical and Sound Cultures](https://cmus.cl)
   
 ## Education and Visiting Positions
-I earned my Ph.D. in Music History at the University of Pennsylvania and have held visiting positions at UT Austin, Brown University, Tulane University, the University of Oregon, and the University of Georgia. In 2027, I will be Loewenstein Fellow and Visiting Professor in Political Science at [Amherst College](https://www.amherst.edu/).
+I earned my Ph.D. in Music History at the University of Pennsylvania and have held visiting positions at UT Austin, Brown University, Tulane University, the University of Oregon, and the University of Georgia. In 2027, I will be Karl Loewenstein Fellow and Visiting Professor in Political Science at Amherst College, where I will teach Music and Protest in Chile, an interdisciplinary course tracing sonic activism from Salvador Allende and Víctor Jara to punk, hip-hop, and Las Tesis.
 
 ## Current Research Projects
 
@@ -19,4 +18,4 @@ I earned my Ph.D. in Music History at the University of Pennsylvania and have he
 
 - 📊 Dataset: [Billboard Hot Latin Songs](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/H5ONQ9) (Harvard Dataverse)
 - 🎤 Presentations: Congreso Chileno de Musicología (Viña del Mar, 2026); LASA Congress (Paris, 2026)
-- 🎓 Visiting Professor: Amherst College (Spring 2027)
+- 🎓 Visiting Professor: Amherst College (Spring 2027) – Teaching "Music and Protest in Chile"
