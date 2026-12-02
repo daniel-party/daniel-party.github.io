@@ -239,7 +239,7 @@ Parallel Degrees Fellowship (Physics and Music), Catholic University of Chile, 1
 
 ## Invited Talks and Workshops
 
-Music Department, Harvard University, Apr 2027
+Musics Abroad Seminar, Mahindra Humanities Center, Harvard University, Apr 2027
 
 Music Department, Wellesley College, Apr 2027
 
