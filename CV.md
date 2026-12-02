@@ -10,7 +10,7 @@ layout: default
 [Employment](#employment) /
 [Education](#education) /
 [Publications](#publications) /
-[Grants](#teaching-awards) /
+[Grants](#teaching-and-supervision-awards) /
 [Invited Talks](#invited-talks-and-workshops) /
 [Conferences](#conference-presentations) /
 [Grad Students](#graduate-students-and-postdoctoral-advisees) /
