@@ -75,7 +75,7 @@ Matilde Hirth Echeverría (Licenciada en Ciencias Sociales, College UC)
 Catalina Arriaza Basualdo (Licenciatura en Ciencias Sociales, College UC)  
 
 ## Thesis students
-Nicolás Rojas Zambrano, Licenciatura en Música, mención Musicología, Pontificia Universidad Católica de Chile
+Nicolás Rojas Zambrano, _Colaborar para protagonizar: persona musical, flow y género en DESEO (2026) de Katteyes_, Licenciatura en Música, mención Musicología, Pontificia Universidad Católica de Chile
 
 ## Funding
 
