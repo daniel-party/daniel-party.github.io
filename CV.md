@@ -171,11 +171,13 @@ Party, D. ed. (2015). [Reflexiones metodológicas e implicancias subjetivas en l
 
 ## Awards, Grants, and Fellowships
 
-### Teaching Awards
+### Teaching and Supervision Awards
 
-Excellence in Teaching Award, Universidad Católica de Chile, 2015  
+Award for Excellence in Doctoral Thesis Supervision, 2026
 
-Most Promising Teacher of Writing Award, Critical Writing Program, University of Pennsylvania, 2005  
+Award for Excellence in Teaching, Universidad Católica de Chile, 2015  
+
+Award for Most Promising Teacher of Writing, Critical Writing Program, University of Pennsylvania, 2005  
 
 
 ### Research Grants
@@ -198,7 +200,6 @@ Listening to Sexuality: An Ethnomusicological Approach, Fondo Puente 13/2019, Vi
 The emergence of patterns of coordination in the course of the development of musical skill: an interdisciplinary approach (Universidad Católica-University of Cambridge project, with Carlos Cornejo, Ian Cross, and Sarah Hawkins), Concurso de Internacionalización de la Investigación en Astrofísica, Cambio Global y Ciencias Cognitivas, 2016-2018  
 
 Listening to Gender: A hermeneutics of music as performance, FONDECYT Regular 1140979, principal researcher, 2014-2018  
-
 International Short Stay Grant (University of Georgia), Vicerrectoría Académica, Pontificia Universidad Católica de Chile, 2015  
 
 A dos voces: hacia una epistemología del dueto en la música pop, Concurso Creación y Cultura Artística, Vicerrectoría de Investigación, Pontificia Universidad Católica de Chile, 2014  
