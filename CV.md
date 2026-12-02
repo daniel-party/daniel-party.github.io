@@ -501,7 +501,9 @@ Popular Music in Theory and Practice (Writing Seminar); Introduction to Music Hi
 
 ### @ Other institutions
 
-Activist Arts in Contemporary Latin America (Institut for Latin American Studies, UT Austin)  
+Music and Protest in Chile (Political Science Department, Amherst College)
+
+Activist Arts in Contemporary Latin America (Institute for Latin American Studies, UT Austin)  
 
 Music, Gender & Sexuality in Latin America (Center for Latin American and Caribbean Studies, Brown University)  
 
