@@ -6,7 +6,7 @@ I study popular music as a cultural and industrial system where gender, sexualit
 - Principal Investigator at [Millennium Nucleus in Musical and Sound Cultures](https://cmus.cl)
   
 ## Education and Visiting Positions
-I earned my Ph.D. in Music History at the University of Pennsylvania and have held visiting positions at UT Austin, Brown University, Tulane University, the University of Oregon, and the University of Georgia. In 2027, I will be Karl Loewenstein Fellow and Visiting Professor in Political Science at Amherst College, where I will teach Music and Protest in Chile, an interdisciplinary course tracing sonic activism from Salvador Allende and Víctor Jara to punk, hip-hop, and Las Tesis.
+I earned my Ph.D. in Music History at the University of Pennsylvania and have held visiting positions at UT Austin, Brown University, Tulane University, the University of Oregon, and the University of Georgia. In 2027, I will be Karl Loewenstein Fellow and Visiting Professor in Political Science at Amherst College, where I will teach _Music and Protest in Chile_, an interdisciplinary course tracing sonic activism from Salvador Allende and Víctor Jara to punk, hip-hop, and Las Tesis.
 
 ## Current Research Projects
 
@@ -16,7 +16,7 @@ I earned my Ph.D. in Music History at the University of Pennsylvania and have he
 
 ## Recent Updates
 
-- 🏆 Award: Excellence in Doctoral Thesis Advising Award, Pontificia Universidad Católica de Chile (Dec 2026)
-- 🎤 Upcoming Invited Talks: USC Thornton School of Music (Mar); Mahindra Humanities Center, Harvard University (Apr); Wellesley College (Apr); Williams College (Apr)
-- 🎓 Visiting Professor: Amherst College (Spring 2027) – Teaching "Music and Protest in Chile"
+- 🏆 Award: Excellence in Doctoral Thesis Advising, Pontificia Universidad Católica de Chile (Dec 2026)
+- 🎤 Upcoming Invited Talks (Spring 2027): USC Thornton School of Music (Mar); Mahindra Humanities Center, Harvard University (Apr); Wellesley College (Apr); Williams College (Apr)
+- 🎓 Visiting Professor: Amherst College (Spring 2027) – Teaching _Music and Protest in Chile_
 - 📊 Dataset: [Billboard Hot Latin Songs](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/H5ONQ9) (Harvard Dataverse)
