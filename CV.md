@@ -511,6 +511,8 @@ Música popular y estudios de género (Diplomado en Estudios de Música Popular,
 
 
 ## In the Media
+Feature in Universidad Católica's ["La complejidad de la música popular"](/assets/img/Libro-Profesores-Titulares-2026.pdf). Feature in _Profesores Titulares: Nombramientos 2026_, Pontificia Universidad Católica de Chile, December, 2026.
+
 ["Entre la física y la música: Daniel Party, el primer docente titular de College"](https://elpuclitico.cl/index.php/2026/07/11/entre-la-fisica-y-la-musica-daniel-party-el-primer-docente-titular-de-college/). Interview in El Puclítico, July 11, 2026
 
 ["Universidad Católica confirma al académico Daniel Party como su primer profesor titular en la historia de College"](https://www.theclinic.cl/2026/06/16/universidad-catolica-confirma-al-academico-daniel-party-como-su-primer-profesor-titular-en-la-historia-de-college/). The Clinic, June 16, 2026.
