@@ -17,6 +17,6 @@ I earned my Ph.D. in Music History at the University of Pennsylvania and have he
 ## Recent Updates
 
 - 🏆 Award: Excellence in Doctoral Thesis Advising, Pontificia Universidad Católica de Chile (Dec 2026)
+- 📊 Dataset: [Billboard Hot Latin Songs](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/H5ONQ9) (Harvard Dataverse)
 - 🎤 Upcoming Invited Talks (Spring 2027): USC Thornton School of Music (Mar); Mahindra Humanities Center, Harvard University (Apr); Wellesley College (Apr); Williams College (Apr)
 - 🎓 Visiting Professor: Amherst College (Spring 2027) – Teaching _Music and Protest in Chile_
-- 📊 Dataset: [Billboard Hot Latin Songs](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/H5ONQ9) (Harvard Dataverse)
